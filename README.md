@@ -1,6 +1,61 @@
-# Saffron Courtyard: AI Restaurant Agent
 
-A chat agent built with Pydantic AI and Streamlit. It answers questions from a knowledge base, takes food orders, books tables and records complaints. The restaurant and all customer data are fictional.
+<div align="center">
+
+# 🍽️ Saffron Courtyard
+### AI Restaurant Agent
+
+*Ask about the menu, order food, book a table or report a problem, all in one chat.*
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-Agent-E92063)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google-Gemini-8E75B2)
+
+</div>
+
+> A student project. The restaurant and all customer data are fictional.
+
+## ✨ Features
+
+| Feature | What it does |
+|---|---|
+| 📖 Questions | Answers about menu, prices, hours, delivery and policies |
+| 🛵 Orders | Calculates the total, asks for confirmation, gives an Order ID |
+| 📅 Reservations | Picks a suitable table and blocks double bookings |
+| 📝 Complaints | Checks the Order ID and email before recording |
+| 🔒 Safety | Refuses off-topic questions and requests for other customers' data |
+
+## 💬 Try saying
+
+- `What is the price of chicken biryani?`
+- `I want to order 2 chicken biryani to DHA.`
+- `Book a table for 4 people tomorrow at 7 pm.`
+- `I want to complain about my order.`
+
+## 📁 Project files
+
+| File | What it is |
+|---|---|
+| 🤖 `app.py` | Agent, tools and chat screen |
+| 📕 `knowledge.pdf` | Restaurant knowledge base |
+| 📄 `knowledge.txt` | Text version read by the agent |
+| 🛵 `orders.csv` | Saved orders |
+| 📅 `reservations.csv` | Saved reservations |
+| 📝 `complaints.csv` | Saved complaints |
+| 📦 `requirements.txt` | Python libraries |
+
+## 📋 Restaurant rules
+
+| Rule | Detail |
+|---|---|
+| 🕛 Opening hours | 12:00 to 23:00 (Friday from 14:00) |
+| ⏰ Last delivery order | 22:15 |
+| 🚚 Delivery fees | Clifton Rs 100, DHA Rs 150, Saddar Rs 200, PECHS Rs 250 |
+| 💰 Minimum order | Rs 800 before delivery fee |
+| 🪑 Table booking | 90 minutes, up to 30 days ahead, up to 10 people |
+| ❌ Cancellations | Orders within 5 minutes, tables at least 2 hours ahead |
+| 🗣️ Complaints | Valid Order ID, within 24 hours |
+| 🚫 Refunds | The agent cannot promise refunds, discounts or free items |
 
 ## Setup (Google Colab)
 
