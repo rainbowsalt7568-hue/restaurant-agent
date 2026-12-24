@@ -70,7 +70,11 @@ Totals, opening hours, table choice and Order ID checks are done in Python, not 
 
 ## Screenshots
 
-![Order](screenshots/order.png)
-![Booking](screenshots/booking.png)
-![Double booking](screenshots/double-booking.png)
-![Complaint](screenshots/complaint.png)
+![Order](<img width="1155" height="458" alt="order png" src="https://github.com/user-attachments/assets/9cecfc01-42a2-40c0-b671-05f03585ff00" />
+)
+![Booking](<img width="1219" height="427" alt="booking png" src="https://github.com/user-attachments/assets/37520c63-237a-4cb7-8014-c6def3924bda" />
+)
+![Double booking](<img width="1194" height="403" alt="double-booking png" src="https://github.com/user-attachments/assets/b279fcd5-9861-4bc2-a814-d13e75e351b5" />
+)
+![Complaint](<img width="1207" height="411" alt="complaint png" src="https://github.com/user-attachments/assets/c4de12f7-5ade-4872-a1b1-2b88f45245b7" />
+)
