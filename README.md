@@ -70,7 +70,9 @@ Totals, opening hours, table choice and Order ID checks are done in Python, not 
 
 ## Screenshots
 
-![Order](<img width="1155" height="458" alt="order png" src="https://github.com/user-attachments/assets/9cecfc01-42a2-40c0-b671-05f03585ff00" />)
-![Booking](<img width="1219" height="427" alt="booking png" src="https://github.com/user-attachments/assets/cf27ceaf-0687-435a-829c-1141db20d471" />)
-![Double booking](<img width="1194" height="403" alt="double-booking png" src="https://github.com/user-attachments/assets/b279fcd5-9861-4bc2-a814-d13e75e351b5" />)
-![Complaint](<img width="1207" height="411" alt="complaint png" src="https://github.com/user-attachments/assets/c4de12f7-5ade-4872-a1b1-2b88f45245b7" />)
+<img width="1155" height="458" alt="order png" src="https://github.com/user-attachments/assets/44ee1999-a663-4f8b-b488-093e95af1fea" />
+<img width="1219" height="427" alt="booking png" src="https://github.com/user-attachments/assets/8270e468-802b-486b-89d6-e8970c6c5eee" />
+<img width="1194" height="403" alt="double-booking png" src="https://github.com/user-attachments/assets/fc0d1067-d500-4724-a6f1-542e5dc387cf" />
+<img width="1207" height="411" alt="complaint png" src="https://github.com/user-attachments/assets/27a35a74-77c5-4a73-9d56-9d6eacdd9620" />
+
+
