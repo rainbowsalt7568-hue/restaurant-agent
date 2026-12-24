@@ -1,0 +1,6 @@
+complaint_id,order_id,description,status,created_at
+CMP-D0A1AE32,ORD-D6863650,chicken biryani was not spicy and it had only one chicken piece and tikka was cold,open,2026-12-24T19:02:39+05:00
+CMP-461C548D,ORD-D6863650,The biryani arrived cold.,open,2026-12-24T19:05:51+05:00
+CMP-8141D867,ORD-D6863650,It was late,open,2026-12-24T19:07:22+05:00
+CMP-8D3F2A5C,ORD-D6863650,The biryani arrived cold.,open,2026-12-24T23:03:45+05:00
+CMP-7ADB89BC,ORD-D6863650,The biryani arrived cold.,open,2026-12-24T23:04:31+05:00

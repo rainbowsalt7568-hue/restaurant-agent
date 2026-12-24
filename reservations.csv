@@ -1,0 +1,5 @@
+reservation_id,name,email,date,start_time,party_size,table_no,status
+RES-C28373B1,umaima,hgywbs@gmail.com,2026-12-25,19:00,10,10,confirmed
+RES-CDFA7129,Sara Ahmed,sara@example.com,2026-12-25,19:00,6,8,confirmed
+RES-1CBDAFA6,Bilal Shah,bilal@example.com,2026-12-25,20:30,10,10,confirmed
+RES-8BF8D19A,Hina Malik,hina@example.com,2026-12-26,15:00,4,4,confirmed
