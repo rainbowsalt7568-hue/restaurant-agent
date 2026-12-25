@@ -130,4 +130,5 @@ Totals, opening hours, table choice and Order ID checks are done in Python, not 
 <img width="1194" height="403" alt="double-booking png" src="https://github.com/user-attachments/assets/fc0d1067-d500-4724-a6f1-542e5dc387cf" />
 <img width="1207" height="411" alt="complaint png" src="https://github.com/user-attachments/assets/27a35a74-77c5-4a73-9d56-9d6eacdd9620" />
 
-
+## 🎥 Demo video
+[▶️ Watch the demo]([paste-your-link-here](https://drive.google.com/file/d/18P-ft-0f392O2GJdgzOxEvqLAP7lkKn7/view?usp=drivesdk))
