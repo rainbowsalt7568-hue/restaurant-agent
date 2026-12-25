@@ -131,4 +131,4 @@ Totals, opening hours, table choice and Order ID checks are done in Python, not 
 <img width="1207" height="411" alt="complaint png" src="https://github.com/user-attachments/assets/27a35a74-77c5-4a73-9d56-9d6eacdd9620" />
 
 ## 🎥 Demo video
-[▶️ Watch the demo]((https://drive.google.com/file/d/18P-ft-0f392O2GJdgzOxEvqLAP7lkKn7/view?usp=drivesdk))
+https://drive.google.com/file/d/18P-ft-0f392O2GJdgzOxEvqLAP7lkKn7/view?usp=drivesdk
